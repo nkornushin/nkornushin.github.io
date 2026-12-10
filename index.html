@@ -22,8 +22,11 @@
     --accent-soft: #e5f3f8;
     --chip: #fff;
   }
+
   * { box-sizing: border-box; }
+
   html { scroll-behavior: smooth; }
+
   body {
     margin: 0;
     font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -33,24 +36,31 @@
     background: var(--paper);
     -webkit-font-smoothing: antialiased;
   }
+
   ::selection { background: #d3ebf5; }
+
   a {
     color: var(--accent);
     text-decoration-thickness: 1px;
     text-underline-offset: 3px;
   }
+
   a:hover { color: #084e6e; }
+
   .hero {
     background:
       radial-gradient(900px 320px at 100% -20%, rgba(126, 200, 227, 0.2), transparent 55%),
       var(--hero);
     color: #f6f3ec;
   }
+
   .wrap {
     width: min(1080px, calc(100% - 40px));
     margin: 0 auto;
   }
+
   .hero-inner { padding: 64px 0 52px; }
+
   .kicker {
     margin: 0 0 18px;
     font-size: 12px;
@@ -59,6 +69,7 @@
     text-transform: uppercase;
     color: #8ecfe6;
   }
+
   h1 {
     margin: 0;
     font-family: "Source Serif 4", Georgia, "Iowan Old Style", Palatino, serif;
@@ -67,17 +78,20 @@
     line-height: 0.96;
     letter-spacing: -0.03em;
   }
+
   .role {
     margin: 22px 0 0;
     font-size: 20px;
     font-weight: 700;
     letter-spacing: -0.02em;
   }
+
   .format {
     margin: 6px 0 0;
     color: var(--hero-muted);
     font-size: 15px;
   }
+
   .facts {
     display: flex;
     flex-wrap: wrap;
@@ -88,6 +102,7 @@
     color: var(--hero-muted);
     font-size: 14px;
   }
+
   .contacts {
     display: flex;
     flex-wrap: wrap;
@@ -97,13 +112,16 @@
     font-size: 15px;
     font-weight: 600;
   }
+
   .contacts a {
     color: #f6f3ec;
     text-decoration: none;
     border-bottom: 1px solid rgba(246, 243, 236, 0.35);
     padding-bottom: 2px;
   }
+
   .contacts a:hover { border-bottom-color: #8ecfe6; color: #fff; }
+
   .layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 300px;
@@ -111,6 +129,7 @@
     padding: 48px 0 72px;
     align-items: start;
   }
+
   h2 {
     margin: 0 0 14px;
     font-size: 12px;
@@ -119,5 +138,340 @@
     text-transform: uppercase;
     color: var(--muted);
   }
+
   .about p { margin: 0 0 12px; }
+
   .note {
+    margin: 18px 0 0;
+    padding: 12px 0 12px 14px;
+    border-left: 2px solid var(--accent);
+    color: #314049;
+    font-size: 14.5px;
+  }
+
+  .job {
+    padding: 22px 0 6px;
+    border-top: 1px solid var(--line);
+  }
+
+  .job:first-of-type { border-top: 0; padding-top: 4px; }
+
+  .job-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px 28px;
+    align-items: baseline;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .company { font-weight: 800; }
+
+  .position {
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .period {
+    margin: 0;
+    flex: 0 0 auto;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: right;
+  }
+
+  .job p { margin: 10px 0; }
+
+  ul { margin: 8px 0 12px; padding-left: 1.15em; }
+
+  li { margin: 4px 0; }
+
+  li::marker { color: var(--accent); }
+
+  .label {
+    margin: 14px 0 8px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .apps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 8px;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apps a {
+    display: inline-block;
+    padding: 6px 11px;
+    border: 1px solid #ddd6cb;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .apps a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .side {
+    position: sticky;
+    top: 24px;
+  }
+
+  .side-block + .side-block { margin-top: 36px; }
+
+  .skills {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .skills li {
+    display: grid;
+    gap: 3px;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .skills li:first-child { border-top: 0; padding-top: 0; }
+
+  .place {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .skills strong {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .skills span {
+    color: #4c5b66;
+    font-size: 13.5px;
+    line-height: 1.4;
+  }
+
+  .langs {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .langs li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+  }
+
+  .langs li:first-child { border-top: 0; padding-top: 0; }
+
+  .langs span { color: var(--muted); text-align: right; }
+
+  section + section { margin-top: 36px; }
+
+  @media (max-width: 860px) {
+    .hero-inner { padding: 40px 0 32px; }
+    .layout {
+      grid-template-columns: 1fr;
+      gap: 40px;
+      padding-top: 32px;
+    }
+    .side { position: static; }
+    .job-head { flex-direction: column; gap: 4px; }
+    .period { text-align: left; }
+    h1 { font-size: 44px; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 12mm 14mm; }
+    body { background: #fff; font-size: 10.5pt; }
+    .hero { background: #fff; color: #111; }
+    .hero-inner { padding: 0 0 10px; }
+    .kicker, .format, .facts { color: #444; }
+    .contacts a { color: #111; border-bottom-color: #111; }
+    .wrap { width: auto; }
+    .layout { display: block; padding: 0; }
+    .side { position: static; margin-top: 16px; }
+    a { color: #111; }
+    .apps a {
+      border: 0;
+      background: transparent;
+      padding: 0 10px 0 0;
+      border-radius: 0;
+    }
+    .job, .skills li { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <p class="kicker">Flutter Developer</p>
+    <h1>Корнюшин Николай</h1>
+    <p class="role">Middle+ / Senior Flutter Developer</p>
+    <p class="format">iOS + Android · удалённо · полная занятость</p>
+    <ul class="facts">
+      <li>Белгород, Россия</li>
+      <li>Мужчина, 44 года · 9 ноября 1982</li>
+    </ul>
+    <address class="contacts">
+      <a href="tel:+79803888394">+7 (980) 388-83-94</a>
+      <a href="mailto:nkornushin@gmail.com">nkornushin@gmail.com</a>
+      <a href="https://t.me/nkornushin" target="_blank" rel="noopener noreferrer">Telegram @nkornushin</a>
+    </address>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <div>
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">О себе</h2>
+      <p>Flutter-разработчик с коммерческим опытом с 2020 года. Делаю приложения для ритейла, фармацевтики, логистики и B2B: REST API, локальное хранение, push, геолокация, карты, релизы в App Store и Google Play. Умею разбирать чужой код, доводить продукт до стора и поддерживать его в проде.</p>
+      <p>Близок к задачам offline-first и полевых сценариев: кэш и локальная БД, работа при нестабильной сети, формы и чек-листы, статусы заявок, карты и геолокация.</p>
+    </section>
+
+    <section aria-labelledby="experience-title">
+      <h2 id="experience-title">Опыт работы</h2>
+
+      <article class="job">
+        <div class="job-head">
+          <h3><span class="company">Fittin</span> <span class="position">— Mobile Developer</span></h3>
+          <p class="period">Апрель 2022 — настоящее время</p>
+        </div>
+        <p class="place">Воронеж / удалённо · <a href="https://fittin.ru" target="_blank" rel="noopener noreferrer">fittin.ru</a></p>
+        <p>Разработка и развитие Flutter-приложений для ритейла «под ключ»: каталог, корзина, заказы, акции, пуши, интеграции с backend.</p>
+        <ul>
+          <li>Архитектура экранов и состояния (в т.ч. Redux / реактивные потоки, Hive для локальных данных)</li>
+          <li>Интеграция с REST API, подготовка сборок и публикация в сторах</li>
+          <li>Работа в нескольких клиентских приложениях параллельно, поддержка релизов</li>
+        </ul>
+        <p class="label">Примеры работ</p>
+        <ul class="apps">
+          <li><a href="https://apps.apple.com/ru/app/европа-маркет/id6449518388" target="_blank" rel="noopener noreferrer">Europa Market</a></li>
+          <li><a href="https://apps.apple.com/ru/app/street-beat-кроссовки-одежда/id1484704923" target="_blank" rel="noopener noreferrer">Street Beat</a></li>
+          <li><a href="https://apps.apple.com/ru/app/holodilnik-ru-мегамаркет/id1531713996" target="_blank" rel="noopener noreferrer">Holodilnik.ru</a></li>
+          <li><a href="https://apps.apple.com/ru/app/фитомаркет-магазин-здоровья/id1536416285" target="_blank" rel="noopener noreferrer">Fitomarket</a></li>
+          <li><a href="https://apps.apple.com/ru/app/salamander/id1639312032" target="_blank" rel="noopener noreferrer">Salamander</a></li>
+          <li><a href="https://apps.apple.com/ru/app/respect-обувь-сумки-аксессуары/id1634795725" target="_blank" rel="noopener noreferrer">Respect</a></li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3><span class="company">Фриланс / частная практика</span> <span class="position">— Flutter Developer</span></h3>
+          <p class="period">Август 2021 — Январь 2022</p>
+        </div>
+        <p class="place">Белгород</p>
+        <ul>
+          <li>Мобильное приложение для путешествий на Flutter: клиентские сценарии, работа с API</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3><span class="company">Таблеточка</span> <span class="position">— Mobile Developer</span></h3>
+          <p class="period">Сентябрь 2020 — Август 2021</p>
+        </div>
+        <p class="place">Аптечная сеть · Белгород</p>
+        <ul>
+          <li>Мобильное приложение сети аптек на Flutter: заказ лекарств, каталог, пользовательские сценарии</li>
+          <li>Стек: <strong>BLoC</strong>, Chopper, Firebase</li>
+          <li>Публикация в Google Play: <a href="https://play.google.com/store/apps/details?id=artes.tabletochka" target="_blank" rel="noopener noreferrer">Таблеточка</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Проекты и продукты</h2>
+
+      <article class="job">
+        <h3>B2B / логистика и склад</h3>
+        <p>Flutter-приложение с заявками и отгрузками, статусами, персоналом. BLoC, Dio/Retrofit, Firebase Messaging, геолокация, Яндекс.Карты, unit-тесты.</p>
+      </article>
+
+      <article class="job">
+        <h3>Агро / полевые сценарии</h3>
+        <p>Локальная БД на Drift (SQLite), кэш объявлений и ленты, connectivity_plus, Cubit/BLoC.</p>
+      </article>
+
+      <article class="job">
+        <h3>Floristum / Flowwow (ранее)</h3>
+        <p>Мобильные клиенты и сценарии обработки заказов. Android-приложение для курьеров — опыт полевых пользователей.</p>
+      </article>
+    </section>
+  </div>
+
+  <aside class="side">
+    <section class="side-block" aria-labelledby="skills-title">
+      <h2 id="skills-title">Навыки</h2>
+      <ul class="skills">
+        <li>
+          <strong>Flutter / Dart</strong>
+          <span>Коммерческая разработка iOS и Android, 4+ года</span>
+        </li>
+        <li>
+          <strong>Архитектура и состояние</strong>
+          <span>BLoC, Cubit, Provider, опыт Redux</span>
+        </li>
+        <li>
+          <strong>Локальное хранение и offline</strong>
+          <span>Drift (SQLite), Hive, SharedPreferences, кэширование, connectivity_plus</span>
+        </li>
+        <li>
+          <strong>Сеть</strong>
+          <span>REST API: Dio, Retrofit, Chopper. Ошибки и ретраи</span>
+        </li>
+        <li>
+          <strong>Интеграции</strong>
+          <span>Firebase Messaging, Crashlytics, Analytics, Storage. Geolocator, Yandex MapKit</span>
+        </li>
+        <li>
+          <strong>Качество</strong>
+          <span>Unit- и widget-тесты, bloc_test, диагностика через Crashlytics</span>
+        </li>
+        <li>
+          <strong>Релизы</strong>
+          <span>Публикация и сопровождение в App Store и Google Play</span>
+        </li>
+        <li>
+          <strong>Платформа</strong>
+          <span>Жизненный цикл приложения, асинхронность и изоляты, нативные SDK</span>
+        </li>
+      </ul>
+      <p class="note">Backend-бэкграунд (PHP, Node.js, SQL) помогает быстрее стыковаться с API и договариваться о контрактах синхронизации.</p>
+    </section>
+
+    <section class="side-block" aria-labelledby="lang-title">
+      <h2 id="lang-title">Языки</h2>
+      <ul class="langs">
+        <li>Русский <span>родной</span></li>
+        <li>Английский <span>документация, рабочий</span></li>
+      </ul>
+    </section>
+  </aside>
+</main>
+
+</body>
+</html>
